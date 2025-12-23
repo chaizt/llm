@@ -1,0 +1,50 @@
+using gpu: 0
+np.random.seed(base_seed + 1): 1
+{'cat_min_frequency': 0.0,
+ 'cat_nan_policy': 'new',
+ 'cat_policy': 'ordinal',
+ 'classify_rule': 'model.llm_rule.demo.tree_full_md20_ml50_0',
+ 'config': {'fit': {}, 'model': {}},
+ 'data_regime': 'few_shot',
+ 'dataset': 'demo',
+ 'dataset_path': 'example_datasets',
+ 'evaluate_option': 'best-val',
+ 'few_shot_random_seed': 42,
+ 'gpu': '0',
+ 'max_depth': 3,
+ 'max_leaf_nodes': 10,
+ 'model_path': 'results_model',
+ 'model_type': 'DeLTa',
+ 'multi': 1,
+ 'n_bins': 2,
+ 'n_estimators': 3,
+ 'n_trials': 100,
+ 'normalization': 'standard',
+ 'num_nan_policy': 'mean',
+ 'num_policy': 'none',
+ 'retune': False,
+ 'save_npy': 'results/demo/RF_md20_ml50_tree20_full_cart_0',
+ 'save_path': 'results_model\\demo-DeLTa\\Norm-standard-Nan-mean-new-Cat-ordinal',
+ 'seed': 0,
+ 'seed_num': 1,
+ 'shot': 2,
+ 'small_model': 'cart',
+ 'task_type': 'full',
+ 'tree_index': 2,
+ 'tune': False}
+Loading dataset: demo from path: example_datasets
+np.random.seed(base_seed + 1): 1
+{'model': {}, 'fit': {'n_bins': 2}}
+********************
+Error importing classify_rule function: module 'model.llm_rule.demo' has no attribute 'tree_full_md20_ml50_0'
+
+STDERR:
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "D:\projects\DeLTa\train_model_classical.py", line 37, in <module>
+    vres, metric_name, predict_logits = method.predict(test_data, info, model_name=args.evaluate_option)
+  File "D:\projects\DeLTa\model\DeLTa.py", line 418, in predict
+    self.tree = tree
+UnboundLocalError: local variable 'tree' referenced before assignment

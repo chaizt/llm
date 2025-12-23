@@ -1,0 +1,17 @@
+Namespace(num_classes='2', small_model='cart', n_ensemble='9', md='20', ml='50', tree='15', dataset='bank')
+file_path: results/bank\bank_md20_ml50_tree15.npy
+LM_vote: results/bank\RF_md20_ml50_tree15_full_cart_0.npy
+LM_vote: results/bank\RF_md20_ml50_tree15_full_cart_1.npy
+LM_vote: results/bank\RF_md20_ml50_tree15_full_cart_2.npy
+LM_vote: results/bank\RF_md20_ml50_tree15_full_cart_3.npy
+LM_vote: results/bank\RF_md20_ml50_tree15_full_cart_4.npy
+LM_vote: results/bank\RF_md20_ml50_tree15_full_cart_5.npy
+LM_vote: results/bank\RF_md20_ml50_tree15_full_cart_6.npy
+LM_vote: results/bank\RF_md20_ml50_tree15_full_cart_7.npy
+LM_vote: results/bank\RF_md20_ml50_tree15_full_cart_8.npy
+LM_vote: results/bank\RF_md20_ml50_tree15_full_cart_9.npy
+RF_vote: results/bank\bank_md20_ml50_tree15.npy
+RF Accuracy MEAN: 0.8974585635359116
+RF AUC MEAN: 0.9093974819878219
+Fused Accuracy MEAN: 0.9011049723756906
+Fused AUC MEAN: 0.9101875587372905

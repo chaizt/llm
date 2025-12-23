@@ -1,0 +1,71 @@
+using gpu: 0
+np.random.seed(base_seed + 1): 1
+{'cat_min_frequency': 0.0,
+ 'cat_nan_policy': 'new',
+ 'cat_policy': 'ordinal',
+ 'classify_rule': 'model.llm_rule.bank.tree_full_md20_ml50_4',
+ 'config': {'fit': {}, 'model': {}},
+ 'data_regime': 'few_shot',
+ 'dataset': 'bank',
+ 'dataset_path': 'example_datasets',
+ 'evaluate_option': 'best-val',
+ 'few_shot_random_seed': 42,
+ 'gpu': '0',
+ 'max_depth': 3,
+ 'max_leaf_nodes': 10,
+ 'model_path': 'results_model',
+ 'model_type': 'DeLTa',
+ 'multi': 1,
+ 'n_bins': 2,
+ 'n_estimators': 3,
+ 'n_trials': 100,
+ 'normalization': 'standard',
+ 'num_nan_policy': 'mean',
+ 'num_policy': 'none',
+ 'retune': False,
+ 'save_npy': 'results/bank/RF_md20_ml50_tree15_full_cart_4',
+ 'save_path': 'results_model\\bank-DeLTa\\Norm-standard-Nan-mean-new-Cat-ordinal',
+ 'seed': 0,
+ 'seed_num': 1,
+ 'shot': 2,
+ 'small_model': 'cart',
+ 'task_type': 'full',
+ 'tree_index': 2,
+ 'tune': False}
+Loading dataset: bank from path: example_datasets
+np.random.seed(base_seed + 1): 1
+{'model': {}, 'fit': {'n_bins': 2}}
+********************
+tree: tree_full_md20_ml50_4
+tree: {'feature': 3, 'threshold': 0.72, 'operator': '<=', 'left': {'feature': 14, 'threshold': -1.67, 'operator': '<=', 'left': {'feature': 5, 'threshold': 0.45, 'operator': '<=', 'left': {'id': 'leaf_1'}, 'right': {'feature': 14, 'threshold': -1.07, 'operator': '<=', 'left': {'id': 'leaf_2'}, 'right': {'id': 'leaf_3'}}}, 'right': {'feature': 14, 'threshold': -0.06, 'operator': '<=', 'left': {'id': 'leaf_4'}, 'right': {'feature': 0, 'threshold': 1.84, 'operator': '<=', 'left': {'id': 'leaf_5'}, 'right': {'id': 'leaf_6'}}}}, 'right': {'feature': 6, 'threshold': -0.04, 'operator': '<=', 'left': {'feature': 11, 'threshold': -0.12, 'operator': '<=', 'left': {'id': 'leaf_7'}, 'right': {'feature': 1, 'threshold': -0.41, 'operator': '<=', 'left': {'id': 'leaf_8'}, 'right': {'id': 'leaf_9'}}}, 'right': {'feature': 14, 'threshold': -1.07, 'operator': '<=', 'left': {'id': 'leaf_10'}, 'right': {'id': 'leaf_11'}}}}
+********************
+read RF train_logit results/bank/bank_md20_ml50_tree15_train.npy
+********************
+fitting negative gradient
+********************
+TEST
+test_logit saved!  results/bank/RF_md20_ml50_tree15_full_cart_4
+DeLTa: 1 Trials
+Accuracy Results: 0.77591160
+Accuracy MEAN = 0.77591160  0.00000000
+Avg_Recall Results: 0.74818744
+Avg_Recall MEAN = 0.74818744  0.00000000
+Avg_Precision Results: 0.62899927
+Avg_Precision MEAN = 0.62899927  0.00000000
+F1 Results: 0.42647059
+F1 MEAN = 0.42647059  0.00000000
+LogLoss Results: 0.67832254
+LogLoss MEAN = 0.67832254  0.00000000
+AUC Results: 0.75717359
+AUC MEAN = 0.75717359  0.00000000
+Time Results: 0.02001047
+Time MEAN = 0.02001047  0.00000000
+-------------------- GPU info --------------------
+CUDA is unavailable.
+--------------------------------------------------
+
+STDERR:
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|| 1/1 [00:00<00:00,  1.91it/s]
+100%|| 1/1 [00:00<00:00,  1.91it/s]
